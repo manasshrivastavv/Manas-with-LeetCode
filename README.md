@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0941-valid-mountain-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0941-valid-mountain-array) |
+| [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Hash Table
 |  |
@@ -16,4 +17,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+## String
+|  |
+| ------- |
+| [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 <!---LeetCode Topics End-->
