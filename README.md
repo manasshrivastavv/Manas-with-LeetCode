@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
 ## Hash Table
 |  |
 | ------- |
