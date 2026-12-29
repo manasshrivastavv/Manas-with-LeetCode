@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0941-valid-mountain-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0941-valid-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Counting
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
