@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0941-valid-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
