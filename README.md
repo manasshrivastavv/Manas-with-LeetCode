@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0941-valid-mountain-array) |
 | [1207-unique-number-of-occurrences](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1480-running-sum-of-1d-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [1480-running-sum-of-1d-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Queue
 |  |
 | ------- |
