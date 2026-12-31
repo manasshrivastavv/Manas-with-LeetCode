@@ -41,10 +41,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0002-add-two-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0002-add-two-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Prefix Sum
 |  |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
