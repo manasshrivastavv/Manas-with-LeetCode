@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1920-build-array-from-permutation](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1920-build-array-from-permutation) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
 ## Hash Table
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0152-maximum-product-subarray) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
