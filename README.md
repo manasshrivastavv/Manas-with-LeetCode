@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0014-longest-common-prefix) |
 | [0128-longest-consecutive-sequence](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0228-summary-ranges](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0228-summary-ranges) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0014-longest-common-prefix) |
 | [1528-shuffle-string](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/1528-shuffle-string) |
 ## Sorting
 |  |
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/manasshrivastavv/Manas-with-LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
